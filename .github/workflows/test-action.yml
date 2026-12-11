@@ -15,7 +15,7 @@ jobs:
           who-to-greet: '@boalq'
 
       - name: Output the answer
-        run: echo "The answer is {{ steps.my-action.outputs.answer }}
+        run: echo "The answer is {{ steps.my-action.outputs.answer }}"
 
       - name: Test Container
         if: ${{ steps.my-action.outputs.answer != 42 }}
